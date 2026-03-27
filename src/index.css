@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #7D22F5;
+  --primary-dark: #321C50;
+  --primary-light: #A78BFA;
+  --accent-blue: #3B82F6;
+  --accent-green: #22C55E;
+  --accent-yellow: #FFCF25;
+  --accent-red: #EF4444;
+  --bg-main: #F5F3FF;
+  --bg-section: #F3F4F6;
+  --bg-card: #FFFFFF;
+  --text-primary: #051F24;
+  --text-secondary: #68656C;
+  --text-light: #9CA3AF;
+  --border: #E5E7EB;
+  --border-light: #F1F5F9;
+  --gradient-primary: linear-gradient(90deg, #7D22F5, #A78BFA);
+}
+
+
+@font-face {
+  font-family: "poppins-regular";
+  src: url("../src/assets/fonts/Poppins-Regular.ttf");
+}
+
+@font-face {
+  font-family: "poppins-semibold";
+  src: url("../src/assets/fonts/Poppins-SemiBold.ttf");
+}
