@@ -1,14 +1,11 @@
-
-
+import { sections } from "../data/contentwrapperdata";
+import EnergyRecruitment from "./EnergyRecruitment";
 
 export default function EnergySection() {
     return (
         <section className="bg-white py-14 md:py-20 px-4 relative">
-            <div className="ab">
-             
-            </div>
             <div className="max-w-[1200px] mx-auto text-center">
-                <p className="text-(--primary) font-light font-[Poppins-regular] text-[14px] mb-2">
+                <p className="text-(--primary) font-light font-[Poppins-regular] text-[14px] mb-2 shadow-[0_-4px_20px_rgba(0,0,0,0.02)]">
                     Why avua?
                 </p>
                 <h1 className="text-[28px] md:text-[42px] font-bold text-gray-900 leading-tight">
@@ -22,6 +19,8 @@ export default function EnergySection() {
                     Our AI-powered platform addresses the unique challenges of the energy sector.
                 </p>
             </div>
+            <EnergyRecruitment />
         </section>
     );
 }
+

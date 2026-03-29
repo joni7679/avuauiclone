@@ -5,6 +5,7 @@ import FeatureSection from '../section/FeatureSection'
 import ChallengesSection from '../section/ChallengesSection'
 import HireEnergySection from '../section/HireEnergySection'
 import EnergySection from '../section/EnergySection'
+import EnergyRecruitment from '../section/EnergyRecruitment'
 
 const Home = () => {
     return (
@@ -15,6 +16,7 @@ const Home = () => {
             <ChallengesSection />
             <HireEnergySection />
             <EnergySection />
+           
         </>
 
     )

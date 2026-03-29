@@ -64,7 +64,7 @@ const FeatureSection = () => {
 
 
                 <div className="flex flex-col xl:flex-row items-center justify-center gap-4 lg:gap-5 w-full">
-                    {featuresData.map((feature) => (
+                    {featuresData.map((feature, index) => (
                         <div key={feature.id}>
                             <div className="bg-white rounded-[24px] p-7 w-full max-w-[300px] border-1 border-[#E2E8F0CC] shadow-[0_4px_20px_rgba(0,0,0,0.03)] flex-1 min-h-[260px]">
                                 <div className="w-11 h-11 rounded-xl bg-[#f5f3ff]  flex items-center justify-center mb-6 border-1 border-[#DBEAFE] ">
@@ -75,12 +75,16 @@ const FeatureSection = () => {
                                 <h3 className="text-[16px] font-bold text-(---text-primary) mb-2.5 font-[Poppins]">
                                     {feature.title}
                                 </h3>
+                                
                                 <p className="text-sm
  text-(--text-secondary) leading-[1.6] font-[Poppins-regular]">
                                     {feature.description}
                                 </p>
+
                             </div>
+                            
                         </div>
+                        
                     ))}
 
                 </div>
