@@ -6,17 +6,16 @@ const HeroSection = () => {
     return (
         <>
             <section className="bg-[var(--bg-main)] h-screen w-full">
-                <div className='container mx-auto flex item-center  px-4 md:px-8 md:py-4 py-2 h-full'>
+                <div className='container mx-auto flex item-center  px-4 md:px-15 md:py-4 py-2 h-full'>
 
                     <div className="h-full flex flex-col justify-center ">
 
                         <div className="inline-flex items-center gap-2    rounded-full ">
-                           
                             <p className="text-[13px] bg-[#ECE2FA] px-3 py-2 rounded-2xl font-medium text-[#5B21B6]">
                                 Energy Recruitment Reimagined
                             </p>
                         </div>
-                        <h1 className="text-[52px] mt-5 leading-[64px] font-[700] text-[var(--text-primary)] mb-[20px]">
+                        <h1 className="text-[45px] mt-5 leading-[58px] font-[700] text-[var(--text-primary)] mb-[20px] font-[]">
                             Power the Future.
                             <br />
                             Transform{" "}
@@ -47,7 +46,6 @@ const HeroSection = () => {
                     <div>
                         <img src={heroImg} alt="" />
                     </div>
-
 
                 </div>
             </section>
