@@ -19,6 +19,25 @@
   --gradient-primary: linear-gradient(90deg, #7D22F5, #A78BFA);
 }
 
+.theme-healthcare {
+  --primary: #3B82F6;
+  --primary-dark: #266ee3;
+  --primary-light: #A78BFA;
+  --accent-blue: #3B82F6;
+  --accent-green: #22C55E;
+  --accent-yellow: #FFCF25;
+  --accent-red: #EF4444;
+  --bg-main: #EEF2FF;
+  --bg-section: #F3F4F6;
+  --bg-card: #FFFFFF;
+  --text-primary: #051F24;
+  --text-secondary: #68656C;
+  --text-light: #9CA3AF;
+  --border: #E5E7EB;
+  --border-light: #F1F5F9;
+  --gradient-primary: linear-gradient(90deg, #3B82F6, hsl(217, 71%, 78%));
+}
+
 
 @font-face {
   font-family: "Poppins-regular";

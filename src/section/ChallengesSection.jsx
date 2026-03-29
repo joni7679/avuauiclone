@@ -144,9 +144,9 @@ export default function ChallengeSection() {
 
                 {/* Header */}
                 <div className="text-center mb-11">
-                    <h1 className="text-[2.1rem] sm:text-[2.5rem] font-extrabold text-gray-900 leading-tight tracking-tight mb-3">
+                    <h1 className="text-[2.1rem] sm:text-[2.5rem] font-extrabold text-(--text-primary) leading-tight tracking-tight mb-3">
                         Energy Talent is Complex.{" "}
-                        <span style={{ color: "#7c3aed" }}>Hiring</span>{" "}
+                        <span className="text-(--primary)">Hiring</span>{" "}
                         Shouldn't Be.
                     </h1>
                     <p className="text-[15px] text-gray-500 max-w-[580px] mx-auto leading-relaxed">

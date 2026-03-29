@@ -10,10 +10,28 @@ const HeroSection = () => {
 
                     <div className="h-full flex flex-col justify-center ">
 
-                        <div className="inline-flex items-center gap-2    rounded-full ">
-                            <p className="text-[13px] bg-[#ECE2FA] px-3 py-2 rounded-2xl font-medium text-[#5B21B6]">
+                        <div className="inline-flex items-center gap-3  px-3.5 py-2 rounded-full">
+
+
+                            <div className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#E9DDF9]">
+                                <svg
+                                    className="w-4 h-4 text-[#7C3AED]"
+                                    fill="none"
+                                    viewBox="0 0 24 24"
+                                    stroke="currentColor"
+                                    strokeWidth="1.8"
+                                >
+                                    <path
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                        d="M12 3l1.5 3.5L17 8l-3.5 1.5L12 13l-1.5-3.5L7 8l3.5-1.5L12 3z"
+                                    />
+                                </svg>
+                            </div>
+                            <p className="text-[13px] font-medium text-[#1F2937] leading-none bg-[#E9DDF9] px-3.5 py-2 rounded">
                                 Energy Recruitment Reimagined
                             </p>
+
                         </div>
                         <h1 className="text-[45px] mt-5 leading-[58px] font-[700] text-[var(--text-primary)] mb-[20px] font-[]">
                             Power the Future.
@@ -32,7 +50,7 @@ const HeroSection = () => {
                             <Button
                                 text="Hire Contractors"
                                 textColor="text-white"
-                                bg="bg-gradient-to-r from-[#8B5CF6] to-[#4C1D95]"
+                                bg="bg-gradient-to-r from-(--primary) to-(--primary-dark)"
                             />
                             <Button
                                 text="Build Your Energy Resume"
